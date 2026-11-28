@@ -8,17 +8,17 @@ X-WR-TIMEZONE:Australia/Sydney
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:78b8c3b5f7d8e14cf6eb665468d351f0a9a2f96a@g2-calendar
-DTSTART:20261113T105500Z
-DTEND:20261113T135500Z
-SUMMARY:G2 vs Team Falcons — CS2
-DESCRIPTION:BLAST Rivals Fall 2026 - Playoffs\nSource: https://liquipedia.net/counterstrike/Liquipedia:Matches
+UID:f980bef5023cbf3f4404ec337f2e7e8e78808813@g2-calendar
+DTSTART:20261129T080000Z
+DTEND:20261129T110000Z
+SUMMARY:G2 vs ONE — CS2
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/counter_strike/g2.ics
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:G2 vs Team Falcons — CS2 starts in 30 minutes
+DESCRIPTION:G2 vs ONE — CS2 starts in 30 minutes
 END:VALARM
 END:VEVENT
 END:VCALENDAR
