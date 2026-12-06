@@ -8,17 +8,17 @@ X-WR-TIMEZONE:Australia/Sydney
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:a74689dee9d6ab660504cbc64b2abc5049c9ecbd@g2-calendar
-DTSTART:20261205T110000Z
-DTEND:20261205T140000Z
-SUMMARY:G2 vs TS — CS2
-DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/counter_strike/g2.ics
+UID:b3bdd9189fae1075fa2b4f88fdc6206e50ba34d2@g2-calendar
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:G2 vs NIP — CS2
+DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/counter_strike/g2.ics
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:G2 vs TS — CS2 starts in 30 minutes
+DESCRIPTION:G2 vs NIP — CS2 starts in 30 minutes
 END:VALARM
 END:VEVENT
 END:VCALENDAR
