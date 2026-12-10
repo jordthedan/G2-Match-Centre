@@ -21,4 +21,60 @@ ACTION:DISPLAY
 DESCRIPTION:G2 vs NIP — CS2 starts in 30 minutes
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:fa34df31a55165dca6d98a59aad6d11b12a72c49@g2-calendar
+DTSTART:20261210T180000Z
+DTEND:20261210T210000Z
+SUMMARY:G2 vs YFP — Valorant
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:G2 vs YFP — Valorant starts in 30 minutes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:05d02914dc9caf5e96185448cb96a0e0c1f9ab34@g2-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T030000Z
+SUMMARY:G2 vs T1 — Valorant
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:G2 vs T1 — Valorant starts in 30 minutes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:680ab194d8a820733103bd4675070719daa8264f@g2-calendar
+DTSTART:20261211T180000Z
+DTEND:20261211T210000Z
+SUMMARY:G2 vs FNC — Valorant
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:G2 vs FNC — Valorant starts in 30 minutes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb5ccd947439c40e6830b6ad39e5a64ebbc1f8a@g2-calendar
+DTSTART:20261212T000000Z
+DTEND:20261212T030000Z
+SUMMARY:G2 vs NV — Valorant
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:G2 vs NV — Valorant starts in 30 minutes
+END:VALARM
+END:VEVENT
 END:VCALENDAR
