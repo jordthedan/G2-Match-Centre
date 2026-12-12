@@ -8,31 +8,17 @@ X-WR-TIMEZONE:Australia/Sydney
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:3bb5ccd947439c40e6830b6ad39e5a64ebbc1f8a@g2-calendar
-DTSTART:20261212T000000Z
-DTEND:20261212T030000Z
-SUMMARY:G2 vs NV — Valorant
-DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
+UID:a7caacec4a02a974c18bbcd3b08b4a62517369d9@g2-calendar
+DTSTART:20261212T230000Z
+DTEND:20261213T020000Z
+SUMMARY:G2 vs ZETA — Valorant
+DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:G2 vs NV — Valorant starts in 30 minutes
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8abb39af286014b23426f3969bd670e4d1abb525@g2-calendar
-DTSTART:20261212T090000Z
-DTEND:20261212T120000Z
-SUMMARY:G2 vs NAVI — CS2
-DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/counter_strike/g2.ics
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:G2 vs NAVI — CS2 starts in 30 minutes
+DESCRIPTION:G2 vs ZETA — Valorant starts in 30 minutes
 END:VALARM
 END:VEVENT
 END:VCALENDAR
