@@ -8,17 +8,17 @@ X-WR-TIMEZONE:Australia/Sydney
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:a7caacec4a02a974c18bbcd3b08b4a62517369d9@g2-calendar
-DTSTART:20261212T230000Z
-DTEND:20261213T020000Z
-SUMMARY:G2 vs ZETA — Valorant
-DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/valorant/g2-esports.ics
+UID:caa52f20e3eeadc808fb21dd8ac56c4830058944@g2-calendar
+DTSTART:20261213T063000Z
+DTEND:20261213T093000Z
+SUMMARY:G2 vs ONE — CS2
+DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nSource: https://raw.githubusercontent.com/snutij/esport_ics/main/ics/counter_strike/g2.ics
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:G2 vs ZETA — Valorant starts in 30 minutes
+DESCRIPTION:G2 vs ONE — CS2 starts in 30 minutes
 END:VALARM
 END:VEVENT
 END:VCALENDAR
